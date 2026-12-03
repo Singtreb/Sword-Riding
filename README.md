@@ -11,8 +11,6 @@
 </div>
 
 ---
-# 此产品计划从v1.5后新版本会全部打包至整合
-# 此项目目前源码版本：v1.3
 ## 包内更新
 ```bash
 Sword-Riding --update
@@ -46,8 +44,10 @@ Sword-Riding --web
 > [!IMPORTANT]
 > 仅在您拥有或获得明确许可的系统上使用 Sword-Riding。
 
-> [!TIP]
-> 不想自托管？完全托管版本可在 [yu123sp.com](https://yu123sp.com/) 获得 — 点击扫描，无需安装或 API 密钥。
+## 授权获取
+```bash
+可向我留言投稿
+```
 
 ## 目录
 
